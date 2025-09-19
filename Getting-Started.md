@@ -1,7 +1,7 @@
 ## 1. Install project 
 
 **1. Cloner repository**
-`git clone <url>`
+`git clone https://github.com/Melissa-code/Garantix.wiki.git`
 
 
 **2. Create a virtualenv et install dependencies**
